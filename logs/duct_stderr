@@ -1,0 +1,29 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:50:55,809 [    INFO] Validating 4 files
+2026-12-13 05:51:01,778 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:51:01,790 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:51:01,809 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:51:01,812 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:51:02,344 [    INFO] [1/4] sub-Injectable/sub-Injectable_ses-waveguide2_ecephys.nwb: OK
+2026-12-13 05:51:02,405 [    INFO] [2/4] sub-Injectable/sub-Injectable_ses-waveguide1_ecephys.nwb: OK
+2026-12-13 05:51:02,407 [    INFO] [3/4] sub-Injectable/sub-Injectable_ses-waveguide3_ecephys.nwb: OK
+2026-12-13 05:51:02,408 [    INFO] [4/4] sub-Injectable/sub-Injectable_ses-waveguide4_ecephys.nwb: OK
+2026-12-13 05:51:02,805 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 4
+By severity:
+  INFO: 4
+By validator:
+  dandi: 4
+By standard:
+  DANDI-LAYOUT: 4
+2026-12-13 05:51:02,805 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.50.53Z-3903.log
+2026-12-13 05:51:03,377 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.51.03Z-5819.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
